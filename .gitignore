@@ -1,0 +1,12 @@
+# Ignore environment config
+config.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+.venv/
+
+# Ignore .idea
+.idea/
